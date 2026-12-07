@@ -1,4 +1,4 @@
-# Proximity-sendor
+# Proximity-sensor
 
 ## AIM:
 To develop a sensor application for proximity sensor using sensor manager in Android Studio.
